@@ -1,0 +1,16 @@
+{
+  "name": "shadowcore",
+  "version": "1.0.0",
+  "description": "All-in-one Discord moderation and leveling bot",
+  "main": "index.js",
+  "private": true,
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "dependencies": {
+    "discord.js": "^14.19.3"
+  }
+}
